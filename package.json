@@ -1,4 +1,17 @@
 {
   "name": "atividade1_jadson",
-  "packageManager": "yarn@4.9.1"
+  "packageManager": "yarn@4.9.1",
+  "scripts": {
+    "build": "tsc index.ts",
+    "start": "node index.js",
+    "dev": "tsc index.ts && node index.js"
+  },
+  "devDependencies": {
+    "@types/readline-sync": "^1.4.8",
+    "@yarnpkg/pnpify": "^4.1.6",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  }
 }
